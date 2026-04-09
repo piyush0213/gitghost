@@ -1,0 +1,16 @@
+name: fs-write
+description: "Writes or overwrites a file in the target repository. 
+  Creates parent directories if they don't exist."
+input_schema:
+  type: object
+  properties:
+    path:
+      type: string
+      description: "Relative path to the file from the repo root"
+    content:
+      type: string
+      description: "The content to write to the file"
+    append:
+      type: boolean
+      description: "If true, appends to existing file instead of overwriting"
+  required: [path, content]

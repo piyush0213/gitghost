@@ -1,0 +1,24 @@
+spec_version: "0.1.0"
+name: gitghost
+version: 1.0.0
+description: "Resurrects abandoned git repositories. Diagnoses why they died, 
+  modernizes their dependencies, writes missing tests, rewrites documentation, 
+  and creates a revival roadmap so any developer can pick up where the original 
+  author left off."
+model:
+  preferred: claude-sonnet-4-5-20250929
+  fallback:
+    - claude-haiku-4-5-20251001
+skills:
+  - repo-autopsy
+  - dependency-revival
+  - test-resurrection
+  - docs-from-the-dead
+  - revival-roadmap
+tags:
+  - open-source
+  - developer-tools
+  - code-analysis
+  - repository-revival
+  - dead-code-resurrection
+  - hackathon

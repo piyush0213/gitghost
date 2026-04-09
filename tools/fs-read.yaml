@@ -1,0 +1,10 @@
+name: fs-read
+description: "Reads a file from the target repository's filesystem. 
+  Returns file contents as a string."
+input_schema:
+  type: object
+  properties:
+    path:
+      type: string
+      description: "Relative path to the file from the repo root"
+  required: [path]
